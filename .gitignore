@@ -1,0 +1,9 @@
+.venv/
+models/
+__pycache__/
+*.pyc
+*.mp3
+ref_tachikoma_mid.wav
+tachikoma_sample.mp3
+test_*.py
+run_and_send.sh
